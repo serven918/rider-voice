@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.41.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.41.0-bate.apk)（Android 12 以上）
+[下载 5.41.1](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.41.1-bate.apk)（Android 12 以上）
 
-## 5.41.0 更新内容
+## 5.41.1 更新内容
+- 没到顾客附近不再提前弹出密码和地址；离开배민时浮层立刻收起，回来自动恢复
 - 大门密码很长时，订单卡片不再挤成一条，密码和要求都看得全
 - 调整面板的“完成”按钮单独放在最下面，白底绿字，不再被挤出屏幕
 - 地图上的信息想放哪就放哪，不再被格子拉走
@@ -65,4 +66,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.40.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.40.0-bate.apk)
+上一个版本：[5.41.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.41.0-bate.apk)
