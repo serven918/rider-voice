@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.39.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.39.0-bate.apk)（Android 12 以上）
+[下载 5.40.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.40.0-bate.apk)（Android 12 以上）
 
-## 5.39.0 更新内容
+## 5.40.0 更新内容
+- 练习教程补齐 8 步、设置教学补齐 7 课，画面和说明与新版一致
 - 同一家店两份时，取餐码上面提示‘双取餐 · 第 2 份’
 - 同一家店连着接两单，第二单也会自动点到店
 - 拖地图上的信息时，对齐的格子更密了
@@ -63,4 +64,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.38.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.38.0-bate.apk)
+上一个版本：[5.39.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.39.0-bate.apk)
