@@ -1,8 +1,15 @@
 # 배달 도우미 测试版
 
-[下载 5.43.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.43.0-bate.apk)（Android 12 以上）
+[下载 5.44.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.44.0-bate.apk)（Android 12 以上）
 
-## 5.43.0 更新内容
+## 5.44.0 更新内容
+- 修好：送餐时拖动第二次，松手后又跳回原来的地方
+- 地图上的圆按钮跟배민的小旗一样大，间距也一样，排成一条直线
+- 大门密码只显示号码，종、호출 显示成小铃铛，열쇠 显示成小钥匙；夹在里面的话放到顾客要求
+- 进商场、地下车库定位不准时，震一下并出现大的“到店”按钮，点一下就行
+- 手点过到店的店，会记住真正的位置，下次更准；可以关掉、可以清空
+- 订单记录满 3 天遮住顾客的密码、电话和门牌，满 180 天自动删除；地图上以前的密码照常显示
+- “测试和调整”直接打开배민커넥트
 - 拖到跟别的东西对齐时会轻轻卡一下并显示线，不会被吸过去
 - “地图上的信息”里可以一次全部恢复默认，还能撤销
 - 跑过的订单可以复制大门密码、整单和文字，也能看顾客写的密码原话
@@ -69,4 +76,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.42.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.42.0-bate.apk)
+上一个版本：[5.43.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.43.0-bate.apk)
