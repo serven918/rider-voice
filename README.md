@@ -1,8 +1,12 @@
 # 배달 도우미 测试版
 
-[下载 5.46.2](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.46.2-bate.apk)（Android 12 以上）
+[下载 5.47.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.47.0-bate.apk)（Android 12 以上）
 
-## 5.46.2 更新内容
+## 5.47.0 更新内容
+- 调整面板多了“居中”：点一下就放到屏幕正中间；按方向键时面板不再一闪一闪；店名、取餐码、地址这些字可以一直挪到屏幕最顶
+- 启动以后滑“跑过的订单”不再卡
+- 记录画面：一样的画面只记一次，省地方；没有 Wi-Fi 也能传，所以更新后会再问你一次同不同意
+- 新装的：要不要“帮助改进软件”，放在主页“准备”里自己选，不再弹窗
 - 更稳更省电：滑地图时少做很多次重复检查；点圆按钮时如果中途换了单，不会点错
 - 记录画面时更省电，不会拖慢送餐
 - 设置里多了“帮助改进软件”：同意以后会记录打过码的配送画面，连 Wi-Fi 时传给开发者；不同意也不影响别的功能，随时能关
@@ -83,4 +87,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.46.1-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.46.1-bate.apk)
+上一个版本：[5.46.2-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.46.2-bate.apk)
