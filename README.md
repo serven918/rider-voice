@@ -1,8 +1,12 @@
 # 배달 도우미 测试版
 
-[下载 5.47.1](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.47.1-bate.apk)（Android 12 以上）
+[下载 5.48.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.48.0-bate.apk)（Android 12 以上）
 
-## 5.47.1 更新内容
+## 5.48.0 更新内容
+- 拍照前、拍照后都显示店名和取餐码。几栋几号跟路名分成两块，各自能拖、能改大小、能单独关
+- 버거킹取好几份时，提示改成“还剩 1 份”“还剩 2 份”，取到第几份都不会写错
+- 记录画面：不点“启动”，打开배민也会记；正在送餐时不会自动上传
+- 第一次安装的，一打开就是调好的位置和大小
 - 挪位置时每一块都能跟别的块对齐（左、右、中间），手按着时对上几条就亮几条，拖回原来的位置四条全亮，松手就灭；圆按钮拖起来不再一卡一卡
 - 调整面板多了“居中”：点一下就放到屏幕正中间；按方向键时面板不再一闪一闪；店名、取餐码、地址这些字可以一直挪到屏幕最顶
 - 启动以后滑“跑过的订单”不再卡
@@ -88,4 +92,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.47.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.47.0-bate.apk)
+上一个版本：[5.47.1-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.47.1-bate.apk)
