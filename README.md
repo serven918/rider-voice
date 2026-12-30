@@ -1,8 +1,12 @@
 # 배달 도우미 测试版
 
-[下载 5.48.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.48.0-bate.apk)（Android 12 以上）
+[下载 5.49.0](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.49.0-bate.apk)（Android 12 以上）
 
-## 5.48.0 更新内容
+## 5.49.0 更新内容
+- 修好：记录画面点“全部删除记录”以后，会接着录，不会自己关掉
+- 修好：버거킹 一次接 3 份时，有时不显示“还剩几份”；打开配送列表也会重新数准
+- 地图上的字按屏幕宽度一起放大缩小，屏幕小的手机上不会再叠在一起
+- 调整面板多了“取消”：挪乱了点一下，位置、大小、风格都回到打开面板之前
 - 拍照前、拍照后都显示店名和取餐码。几栋几号跟路名分成两块，各自能拖、能改大小、能单独关
 - 버거킹取好几份时，提示改成“还剩 1 份”“还剩 2 份”，取到第几份都不会写错
 - 记录画面：不点“启动”，打开배민也会记；正在送餐时不会自动上传
@@ -92,4 +96,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.47.1-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.47.1-bate.apk)
+上一个版本：[5.48.0-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.48.0-bate.apk)
