@@ -1,8 +1,8 @@
 # 배달 도우미 测试版
 
-[下载 5.50.7](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.7-bate.apk)（Android 12 以上）
+[下载 5.50.8](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.8-bate.apk)（Android 12 以上）
 
-## 5.50.7 更新内容
+## 5.50.8 更新内容
 - 几份送同一家：路上只显示要送的那一份，到了停下车才全列出来，不挡路线，下面写“3 份都送这一家”，送完一份少一份
 - 到了楼下停好车，同一栋楼别的户还有外卖时，橙色提示“同楼还有 1 份，一起带上去”，写明几호、店名、取餐号，不用下来再上去
 - 弹窗上有两份去同一栋楼时，取完货自动看一眼配送列表（约 1 秒），分清是不是同一户。取完以后自己点开过就不再点。没把握全了会写“至少”，不会说少
@@ -130,4 +130,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.5-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.5-bate.apk)
+上一个版本：[5.50.7-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.7-bate.apk)
