@@ -1,8 +1,10 @@
 # 배달 도우미 测试版
 
-[下载 5.50.15](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.15-bate.apk)（Android 12 以上）
+[下载 5.50.16](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.16-bate.apk)（Android 12 以上）
 
-## 5.50.15 更新内容
+## 5.50.16 更新内容
+- 修好：顾客把几栋几号写成“101-402”“제101동 제402호”时，没有变成红边大字
+- 修好：明明按住的是字，却点到了地图。地址压着地图上的 NAVER 小标志，店名、取餐码压着배민 的小人、列表按钮时，都按不住、拖不动
 - 修好：小区名占两行时盖住客户要求、密码。现在自动往下让，下一单没盖住就回到你摆的位置
 - 修好：拖动地图上的字时画面换了，对齐用的小点会留满整个屏幕
 - 同一家店几份：每个取餐码后面各写各的 조리중 / 조리완료，一眼看出还差哪份。到店自动看一眼列表，约 1 秒
@@ -153,4 +155,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.14-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.14-bate.apk)
+上一个版本：[5.50.15-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.15-bate.apk)
