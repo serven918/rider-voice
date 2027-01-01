@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.19](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.19-bate.apk)（Android 12 以上）
+[下载 5.50.20](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.20-bate.apk)（Android 12 以上）
 
-## 5.50.19 更新内容
+## 5.50.20 更新内容
+- 管理 도우미：上面显示用户数量、今天在用的、停用中的；能搜名字、型号、编号
 - 餐做好（조리완료）时响叮咚两次，不再是滴三声
 - 门卫的图标换成男警察 👮‍♂️
 - “密码共用管理”改名叫“管理 도우미”
@@ -167,4 +168,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.18-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.18-bate.apk)
+上一个版本：[5.50.19-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.19-bate.apk)
