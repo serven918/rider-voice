@@ -1,8 +1,10 @@
 # 배달 도우미 测试版
 
-[下载 5.50.17](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.17-bate.apk)（Android 12 以上）
+[下载 5.50.18](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.18-bate.apk)（Android 12 以上）
 
-## 5.50.17 更新内容
+## 5.50.18 更新内容
+- 去店路上、到店后也一样：店名、地址长了压到别的字，就自动往下让，下一单回到你摆的位置
+- 修好：开着远程控制、银行这类软件时，它们会藏起所有悬浮球，被误当成手机出毛病
 - 修好：几栋几号字多时会缩成普通大小，或者盖住客户要求、密码。现在字不缩小，下面的自动往下让
 - 配送软件不让截图，所以日志里多记一样：地图上每块字在哪、几行、多大。不记地址、店名、密码
 - 修好：顾客把几栋几号写成“101-402”“제101동 제402호”时，没有变成红边大字
@@ -157,4 +159,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.16-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.16-bate.apk)
+上一个版本：[5.50.17-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.17-bate.apk)
