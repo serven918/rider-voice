@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.40](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.40-bate.apk)（Android 12 以上）
+[下载 5.50.41](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.41-bate.apk)（Android 12 以上）
 
-## 5.50.40 更新内容
+## 5.50.41 更新内容
+- 修好：“○○로1234번길 60”这种门牌号大一点的小路，以前当成查不到，到楼下都没有信息。现在也按路口估位置，1 公里以内就显示
 - 店的地址：楼名（○○상가、○○빌딩）写到几层几号前面，不再跟在后面一长串；“일부호”这种没用的字不写
 - 店的地址里几号一律写成红色大字，不再剩下黑色小字；两间打通的店（101,102호）两个号都写
 - 修好：从别的软件切回 배민 时，到店点得太快、提示“按钮已消失”。现在等按钮站稳再点，也不再提示
@@ -196,4 +197,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.39-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.39-bate.apk)
+上一个版本：[5.50.40-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.40-bate.apk)
