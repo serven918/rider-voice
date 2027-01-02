@@ -1,8 +1,11 @@
 # 배달 도우미 测试版
 
-[下载 5.50.21](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.21-bate.apk)（Android 12 以上）
+[下载 5.50.22](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.22-bate.apk)（Android 12 以上）
 
-## 5.50.21 更新内容
+## 5.50.22 更新内容
+- 去店路上同一家店有几份时，每个取餐码下面写它自己的 조리중 / 조리완료，不再盖住码和배민 的按钮；测试和调整里可以切换“一份 / 两份”
+- 修好：停用了语音和自动点击的手机，来单时还写着“稍等”，还会自动点开弹窗
+- 管理 도우미：没起名字的手机，型号不再写两遍；韩文补全
 - 订单页去掉“设置”按钮，要改的在下面的“设置 → 跑过的订单”里
 - 管理 도우미：上面显示用户数量、今天在用的、停用中的；能搜名字、型号、编号
 - 餐做好（조리완료）时响叮咚两次，不再是滴三声
@@ -169,4 +172,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.20-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.20-bate.apk)
+上一个版本：[5.50.21-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.21-bate.apk)
