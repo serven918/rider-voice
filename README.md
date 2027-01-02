@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.33](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.33-bate.apk)（Android 12 以上）
+[下载 5.50.34](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.34-bate.apk)（Android 12 以上）
 
-## 5.50.33 更新内容
+## 5.50.34 更新内容
+- 去店路上：店家在“가게정보”里写了“찾아오는 길”的，直接显示在店的地址下面，不用拉开卡片
 - 充电时手机弹“온도가 낮아 충전이 느려집니다”，自动替你点 확인，不要的话在 设置 → 来新单时 里关
 - 电话、短信图标恢复成原来那么大，贴着卡片横杠
 - 同一家店取两份以上：取完的那份取餐码不再消失，变灰打勾 ✓，普通店也一样
@@ -193,4 +194,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.32-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.32-bate.apk)
+上一个版本：[5.50.33-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.33-bate.apk)
