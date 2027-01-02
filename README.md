@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.23](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.23-bate.apk)（Android 12 以上）
+[下载 5.50.24](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.24-bate.apk)（Android 12 以上）
 
-## 5.50.23 更新内容
+## 5.50.24 更新内容
+- 拍照时不再显示取餐码，拍完照的画面照旧显示
 - “○○로1234번길”这种小路，地图查不到时按路口估位置，离顾客多远、到附近显示信息都能用了
 - 取完餐，地图上马上就有电话、短信按钮，不用等到顾客附近
 - 去店路上同一家店有几份时，每个取餐码下面写它自己的 조리중 / 조리완료，不再盖住码和배민 的按钮；测试和调整里可以切换“一份 / 两份”
@@ -174,4 +175,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.22-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.22-bate.apk)
+上一个版本：[5.50.23-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.23-bate.apk)
