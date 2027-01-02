@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.26](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.26-bate.apk)（Android 12 以上）
+[下载 5.50.27](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.27-bate.apk)（Android 12 以上）
 
-## 5.50.26 更新内容
+## 5.50.27 更新内容
+- 自己加的悬浮球，在哪里都显示，打开那个软件以后也在
 - 电话、短信图标始终在 배민 卡片的线下面，历史密码始终在线上面，卡片高低变了会自动跟着挪
 - “以前的密码”改名叫“历史密码”
 - 悬浮球能加手机里任意一个软件：设置 → 悬浮球 → 添加别的软件，能翻着找，也能搜
@@ -185,4 +186,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.24-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.24-bate.apk)
+上一个版本：[5.50.26-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.26-bate.apk)
