@@ -1,8 +1,10 @@
 # 배달 도우미 测试版
 
-[下载 5.50.41](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.41-bate.apk)（Android 12 以上）
+[下载 5.50.42](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.42-bate.apk)（Android 12 以上）
 
-## 5.50.41 更新内容
+## 5.50.42 更新内容
+- 修好：连着几天的任务（比如 65 单 75,000원、再加 20 单 30,000원）没到结束日期就提前算进今天，今日收入变多。现在等任务结束、배민 结算以后才算
+- 大家共享楼的位置：有人送到过的楼，你接到同一栋时直接用准确位置，地图查不到也有，不用更新软件。你送到的楼也会传给大家，只传楼的位置，不传几号、顾客、订单；不想传，在 设置 → 共用 → 到店 里关掉“把我送到过的楼告诉大家”
 - 修好：“○○로1234번길 60”这种门牌号大一点的小路，以前当成查不到，到楼下都没有信息。现在也按路口估位置，1 公里以内就显示
 - 店的地址：楼名（○○상가、○○빌딩）写到几层几号前面，不再跟在后面一长串；“일부호”这种没用的字不写
 - 店的地址里几号一律写成红色大字，不再剩下黑色小字；两间打通的店（101,102호）两个号都写
@@ -197,4 +199,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.40-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.40-bate.apk)
+上一个版本：[5.50.41-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.41-bate.apk)
