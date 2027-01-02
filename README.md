@@ -1,8 +1,10 @@
 # 배달 도우미 测试版
 
-[下载 5.50.29](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.29-bate.apk)（Android 12 以上）
+[下载 5.50.30](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.30-bate.apk)（Android 12 以上）
 
-## 5.50.29 更新内容
+## 5.50.30 更新内容
+- 修好：电话、短信图标离卡片的横杠太远、挡住地址。现在小一点，贴在横杠那一行，不挡地址；历史密码也贴着卡片上边
+- 料理完成的铃声前面空出半秒，开头不容易被耳机吞掉
 - 맥도날드 跟 버거킹 一样处理：显示真正要报的号，取好几份时提示“还剩几份”
 - 今日跑单时间改成真正跑单的时间：배민 开着接单、或手上有单才算，休息不算
 - 自己加的悬浮球，在哪里都显示，打开那个软件以后也在
@@ -188,4 +190,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.28-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.28-bate.apk)
+上一个版本：[5.50.29-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.29-bate.apk)
