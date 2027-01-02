@@ -1,8 +1,9 @@
-# 배달 도우미 安装包
+# 배달 도우미 测试版
 
-[下载 5.50.46](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.46.apk)（Android 12 以上）
+[下载 5.50.47](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.47-bate.apk)（Android 12 以上）
 
-## 5.50.46 更新内容
+## 5.50.47 更新内容
+- 쿠팡 来新单也能用口令接单、拒单。还在试，只给帮忙测试的人单独打开；别人的 쿠팡 还是准备中
 - 修好：送到一半更新或重启过软件，一家店取两份时只显示一个取餐码。现在看过一次列表就都记得
 - 不进任务页也能记任务奖励：在 배민 首页把下面那块往上滑，看到任务卡片就记，跟任务页一样
 - 上传日志时带上最后看过的任务页，查收入算错用；金额和日期的数字都打码
