@@ -1,8 +1,9 @@
 # 배달 도우미 测试版
 
-[下载 5.50.45](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.45-bate.apk)（Android 12 以上）
+[下载 5.50.46](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.46-bate.apk)（Android 12 以上）
 
-## 5.50.45 更新内容
+## 5.50.46 更新内容
+- 修好：送到一半更新或重启过软件，一家店取两份时只显示一个取餐码。现在看过一次列表就都记得
 - 不进任务页也能记任务奖励：在 배민 首页把下面那块往上滑，看到任务卡片就记，跟任务页一样
 - 上传日志时带上最后看过的任务页，查收入算错用；金额和日期的数字都打码
 - 修好：连着几天的任务（比如 65 单 75,000원、再加 20 单 30,000원）没到结束日期就提前算进今天，今日收入变多。现在等任务结束、배민 结算 以后才算，追加的那一档也会算上
@@ -201,4 +202,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.44-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.44-bate.apk)
+上一个版本：[5.50.45-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.45-bate.apk)
