@@ -1,6 +1,6 @@
-# 배달 도우미 测试版
+# 배달 도우미 安装包
 
-[下载 5.50.46](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.46-bate.apk)（Android 12 以上）
+[下载 5.50.46](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.46.apk)（Android 12 以上）
 
 ## 5.50.46 更新内容
 - 修好：送到一半更新或重启过软件，一家店取两份时只显示一个取餐码。现在看过一次列表就都记得
@@ -202,4 +202,4 @@
 - 练习用假订单试一遍，“流程演示”从来单到送达自动放一遍
 - 更安全：接单、拒单按钮没听到口令绝不会点；订单换了也不点
 
-上一个版本：[5.50.45-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.45-bate.apk)
+上一个版本：[5.50.46-bate](https://raw.githubusercontent.com/serven918/rider-voice/beta/RiderVoice-5.50.46-bate.apk)
